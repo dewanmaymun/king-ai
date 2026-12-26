@@ -67,6 +67,6 @@ app.post("/api/chat", (req, res) => {
   apiReq.end();
 });
 
-app.listen(3000, "127.0.0.1", () => {
+app.listen(process.env.PORT || 3000, "0.0.0.0", () => {
   console.log("KING AI Exact Match Mode Started!");
 });
