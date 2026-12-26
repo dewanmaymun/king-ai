@@ -38,7 +38,7 @@ app.post("/api/chat", (req, res) => {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "Authorization": "Bearer " + process.env.GROQ_API_KEY.trim(),
+      "Authorization": "Bearer " + (process.env.GROQ_API_KEY || "").trim(),
       "Content-Length": Buffer.byteLength(payload)
     }
   };
