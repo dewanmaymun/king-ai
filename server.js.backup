@@ -1,0 +1,18 @@
+const express = require("express");
+const cors = require("cors");
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+app.use(express.static("public"));
+
+app.get("/api", (req, res) => {
+  res.json({
+    name: "KING AI",
+    status: "Online"
+  });
+});
+
+app.listen(3000, "127.0.0.1", () => {
+  console.log("KING AI Started!");
+});
